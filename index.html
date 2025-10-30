@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hifz Program - Quran Memorization Classes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-img">
+                    <!-- Your logo will be placed here -->
+                    <img src="./images/logo.jpg" alt="Hifz Program Logo">
+                </div>
+                <div class="logo-text">
+                    <h1>Hifz Program</h1>
+                    <p>Quran Memorization & Islamic Studies</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#social">Social Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Memorize the Quran with Excellence</h2>
+            <p>Join our comprehensive Hifz program designed to help students of all ages memorize the Holy Quran with
+                proper Tajweed and understanding.</p>
+            <a href="#programs" class="btn">View Programs</a>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Programs</h2>
+                <p>Choose the program that best fits your schedule and learning goals</p>
+            </div>
+
+            <div class="program-cards">
+                <!-- Full Time Program -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Full Time Hifz Program</h3>
+                        <p>Monday - Thursday, 5pm - 7pm</p>
+                        <div class="program-price">$200 per student</div>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Intensive Quran memorization</li>
+                            <li><i class="fas fa-check"></i> Tajweed rules implementation</li>
+                            <li><i class="fas fa-check"></i> Regular revision sessions</li>
+                            <li><i class="fas fa-check"></i> Progress assessments</li>
+                            <li><i class="fas fa-check"></i> Islamic studies integration</li>
+                        </ul>
+                        <button class="btn enroll-btn" data-program="full-time">Enroll Now</button>
+
+                        <!-- Full Time Form -->
+                        <div class="form-container" id="full-time-form">
+                            <h3>Full Time Hifz Program Registration</h3>
+                            <p class="price-note">Total: $200 per student</p>
+                            <form id="fullTimeForm">
+                                <div class="form-group">
+                                    <label for="ft-parent-name">Parent Full Name</label>
+                                    <input type="text" class="form-control" id="ft-parent-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ft-student-name">Student Full Name</label>
+                                    <input type="text" class="form-control" id="ft-student-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ft-student-age">Student Age</label>
+                                    <input type="number" class="form-control" id="ft-student-age" min="5" max="18"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ft-address">Address</label>
+                                    <input type="text" class="form-control" id="ft-address" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="ft-contact">Contact Number</label>
+                                        <input type="tel" class="form-control" id="ft-contact" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="ft-emergency">Emergency Contact Number</label>
+                                        <input type="tel" class="form-control" id="ft-emergency" required>
+                                    </div>
+                                </div>
+
+                                <div class="allergy-medicine-section">
+                                    <h5>Student Health Information</h5>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ft-allergy" name="ft-allergy">
+                                            <label for="ft-allergy">Food Allergies</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ft-medicine" name="ft-medicine">
+                                            <label for="ft-medicine">Takes Regular Medicine</label>
+                                        </div>
+                                    </div>
+                                    <div class="details-input">
+                                        <label for="ft-health-details">Please provide details if yes:</label>
+                                        <textarea class="form-control" id="ft-health-details" rows="2"
+                                            placeholder="Specify allergies, medications, or any health concerns..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="payment-instructions">
+                                    <h5>Payment Instructions</h5>
+                                    <p>Please complete your payment using one of these methods:</p>
+                                    <div class="payment-method">
+                                        <strong>PayPal:</strong> @MohamedHaadii
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>E-Transfer:</strong> mohamed.haadii114q@gmail.com
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>Credit/Debit Card:</strong> Available through our secure payment portal
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn" style="margin-top: 20px; width: 100%;">Complete
+                                    Registration</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part Time Program -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Part Time Hifz Program</h3>
+                        <p>Thursdays 5pm-6pm & Sundays 4pm-5pm</p>
+                        <div class="program-price">$100 per student</div>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Flexible Quran memorization</li>
+                            <li><i class="fas fa-check"></i> Basic Tajweed rules</li>
+                            <li><i class="fas fa-check"></i> Weekend learning option</li>
+                            <li><i class="fas fa-check"></i> Periodic assessments</li>
+                            <li><i class="fas fa-check"></i> Focus on retention</li>
+                        </ul>
+                        <button class="btn enroll-btn" data-program="part-time">Enroll Now</button>
+
+                        <!-- Part Time Form -->
+                        <div class="form-container" id="part-time-form">
+                            <h3>Part Time Hifz Program Registration</h3>
+                            <p class="price-note">Total: $100 per student</p>
+                            <form id="partTimeForm">
+                                <div class="form-group">
+                                    <label for="pt-parent-name">Parent Full Name</label>
+                                    <input type="text" class="form-control" id="pt-parent-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pt-student-name">Student Full Name</label>
+                                    <input type="text" class="form-control" id="pt-student-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pt-student-age">Student Age</label>
+                                    <input type="number" class="form-control" id="pt-student-age" min="5" max="18"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pt-address">Address</label>
+                                    <input type="text" class="form-control" id="pt-address" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="pt-contact">Contact Number</label>
+                                        <input type="tel" class="form-control" id="pt-contact" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="pt-emergency">Emergency Contact Number</label>
+                                        <input type="tel" class="form-control" id="pt-emergency" required>
+                                    </div>
+                                </div>
+
+                                <div class="allergy-medicine-section">
+                                    <h5>Student Health Information</h5>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="pt-allergy" name="pt-allergy">
+                                            <label for="pt-allergy">Food Allergies</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="pt-medicine" name="pt-medicine">
+                                            <label for="pt-medicine">Takes Regular Medicine</label>
+                                        </div>
+                                    </div>
+                                    <div class="details-input">
+                                        <label for="pt-health-details">Please provide details if yes:</label>
+                                        <textarea class="form-control" id="pt-health-details" rows="2"
+                                            placeholder="Specify allergies, medications, or any health concerns..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="payment-instructions">
+                                    <h5>Payment Instructions</h5>
+                                    <p>Please complete your payment using one of these methods:</p>
+                                    <div class="payment-method">
+                                        <strong>PayPal:</strong> @MohamedHaadii
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>E-Transfer:</strong> mohamed.haadii114q@gmail.com
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>Credit/Debit Card:</strong> Available through our secure payment portal
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn" style="margin-top: 20px; width: 100%;">Complete
+                                    Registration</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Programs -->
+            <div class="section-title" style="margin-top: 80px;">
+                <h2>Additional Programs</h2>
+                <p>Expand your Islamic knowledge with our other educational programs</p>
+            </div>
+
+            <div class="program-cards">
+                <!-- Arabic Language Program -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Arabic Language Program</h3>
+                        <p>Flexible scheduling available</p>
+                        <div class="program-price">$150 per student</div>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Modern Standard Arabic</li>
+                            <li><i class="fas fa-check"></i> Quranic Arabic focus</li>
+                            <li><i class="fas fa-check"></i> Reading, writing & conversation</li>
+                            <li><i class="fas fa-check"></i> Beginner to advanced levels</li>
+                            <li><i class="fas fa-check"></i> Small class sizes</li>
+                        </ul>
+                        <button class="btn enroll-btn" data-program="arabic">Enroll Now</button>
+
+                        <!-- Arabic Program Form -->
+                        <div class="form-container" id="arabic-form">
+                            <h3>Arabic Language Program Registration</h3>
+                            <p class="price-note">Total: $150 per student</p>
+                            <form id="arabicForm">
+                                <div class="form-group">
+                                    <label for="ar-parent-name">Parent Full Name</label>
+                                    <input type="text" class="form-control" id="ar-parent-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ar-student-name">Student Full Name</label>
+                                    <input type="text" class="form-control" id="ar-student-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ar-student-age">Student Age</label>
+                                    <input type="number" class="form-control" id="ar-student-age" min="5" max="18"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ar-address">Address</label>
+                                    <input type="text" class="form-control" id="ar-address" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="ar-contact">Contact Number</label>
+                                        <input type="tel" class="form-control" id="ar-contact" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="ar-emergency">Emergency Contact Number</label>
+                                        <input type="tel" class="form-control" id="ar-emergency" required>
+                                    </div>
+                                </div>
+
+                                <div class="allergy-medicine-section">
+                                    <h5>Student Health Information</h5>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ar-allergy" name="ar-allergy">
+                                            <label for="ar-allergy">Food Allergies</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ar-medicine" name="ar-medicine">
+                                            <label for="ar-medicine">Takes Regular Medicine</label>
+                                        </div>
+                                    </div>
+                                    <div class="details-input">
+                                        <label for="ar-health-details">Please provide details if yes:</label>
+                                        <textarea class="form-control" id="ar-health-details" rows="2"
+                                            placeholder="Specify allergies, medications, or any health concerns..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="payment-instructions">
+                                    <h5>Payment Instructions</h5>
+                                    <p>Please complete your payment using one of these methods:</p>
+                                    <div class="payment-method">
+                                        <strong>PayPal:</strong> @MohamedHaadii
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>E-Transfer:</strong> mohamed.haadii114q@gmail.com
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>Credit/Debit Card:</strong> Available through our secure payment portal
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn" style="margin-top: 20px; width: 100%;">Complete
+                                    Registration</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reading & Writing Program -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Quran Reading & Writing</h3>
+                        <p>Weekend and evening options</p>
+                        <div class="program-price">$120 per student</div>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Arabic alphabet mastery</li>
+                            <li><i class="fas fa-check"></i> Proper pronunciation (Makharij)</li>
+                            <li><i class="fas fa-check"></i> Basic Tajweed rules</li>
+                            <li><i class="fas fa-check"></i> Quranic writing practice</li>
+                            <li><i class="fas fa-check"></i> Fluency development</li>
+                        </ul>
+                        <button class="btn enroll-btn" data-program="reading">Enroll Now</button>
+
+                        <!-- Reading Program Form -->
+                        <div class="form-container" id="reading-form">
+                            <h3>Quran Reading & Writing Registration</h3>
+                            <p class="price-note">Total: $120 per student</p>
+                            <form id="readingForm">
+                                <div class="form-group">
+                                    <label for="rd-parent-name">Parent Full Name</label>
+                                    <input type="text" class="form-control" id="rd-parent-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="rd-student-name">Student Full Name</label>
+                                    <input type="text" class="form-control" id="rd-student-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="rd-student-age">Student Age</label>
+                                    <input type="number" class="form-control" id="rd-student-age" min="5" max="18"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="rd-address">Address</label>
+                                    <input type="text" class="form-control" id="rd-address" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="rd-contact">Contact Number</label>
+                                        <input type="tel" class="form-control" id="rd-contact" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="rd-emergency">Emergency Contact Number</label>
+                                        <input type="tel" class="form-control" id="rd-emergency" required>
+                                    </div>
+                                </div>
+
+                                <div class="allergy-medicine-section">
+                                    <h5>Student Health Information</h5>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="rd-allergy" name="rd-allergy">
+                                            <label for="rd-allergy">Food Allergies</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="rd-medicine" name="rd-medicine">
+                                            <label for="rd-medicine">Takes Regular Medicine</label>
+                                        </div>
+                                    </div>
+                                    <div class="details-input">
+                                        <label for="rd-health-details">Please provide details if yes:</label>
+                                        <textarea class="form-control" id="rd-health-details" rows="2"
+                                            placeholder="Specify allergies, medications, or any health concerns..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="payment-instructions">
+                                    <h5>Payment Instructions</h5>
+                                    <p>Please complete your payment using one of these methods:</p>
+                                    <div class="payment-method">
+                                        <strong>PayPal:</strong> @MohamedHaadii
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>E-Transfer:</strong> mohamed.haadii114q@gmail.com
+                                    </div>
+                                    <div class="payment-method">
+                                        <strong>Credit/Debit Card:</strong> Available through our secure payment portal
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn" style="margin-top: 20px; width: 100%;">Complete
+                                    Registration</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ijazah Program -->
+            <div class="section-title" style="margin-top: 80px;">
+                <h2>Advanced Certification</h2>
+                <p>For those who have completed Quran memorization</p>
+            </div>
+
+            <div class="program-cards">
+                <!-- Ijazah Program -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Ijazah Program</h3>
+                        <p>In-person after Fajr Salah at Mosque Towfiq</p>
+                        <div class="free-program">FREE - No Charge</div>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 10 Qira'at Ijazah Certification</li>
+                            <li><i class="fas fa-check"></i> Direct transmission from Moalim Mohamed Haadii</li>
+                            <li><i class="fas fa-check"></i> Verified chain of narration (Sanad)</li>
+                            <li><i class="fas fa-check"></i> For those who have memorized the Quran</li>
+                            <li><i class="fas fa-check"></i> Personal mentoring and evaluation</li>
+                        </ul>
+                        <button class="btn enroll-btn" data-program="ijazah">Apply for Ijazah</button>
+
+                        <!-- Ijazah Form -->
+                        <div class="form-container" id="ijazah-form">
+                            <h3>Ijazah Program Application</h3>
+                            <p class="price-note" style="color: #28a745;">FREE - No Charge</p>
+                            <form id="ijazahForm">
+                                <div class="form-group">
+                                    <label for="ij-student-name">Your Full Name</label>
+                                    <input type="text" class="form-control" id="ij-student-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ij-age">Your Age</label>
+                                    <input type="number" class="form-control" id="ij-age" min="15" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ij-contact">Contact Number</label>
+                                    <input type="tel" class="form-control" id="ij-contact" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ij-experience">Quran Memorization Experience</label>
+                                    <textarea class="form-control" id="ij-experience" rows="3"
+                                        placeholder="Please describe your Quran memorization journey and current level..."
+                                        required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ij-previous-ijazah">Previous Ijazah (if any)</label>
+                                    <input type="text" class="form-control" id="ij-previous-ijazah"
+                                        placeholder="Mention any previous certifications...">
+                                </div>
+
+                                <div class="allergy-medicine-section">
+                                    <h5>Health Information</h5>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ij-allergy" name="ij-allergy">
+                                            <label for="ij-allergy">Food Allergies</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="ij-medicine" name="ij-medicine">
+                                            <label for="ij-medicine">Takes Regular Medicine</label>
+                                        </div>
+                                    </div>
+                                    <div class="details-input">
+                                        <label for="ij-health-details">Please provide details if yes:</label>
+                                        <textarea class="form-control" id="ij-health-details" rows="2"
+                                            placeholder="Specify allergies, medications, or any health concerns..."></textarea>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn"
+                                    style="margin-top: 20px; width: 100%; background-color: #28a745;">Submit
+                                    Application</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Social Media Section -->
+    <section class="social-media" id="social">
+        <div class="container">
+            <div class="social-title">
+                <h2>Follow Us on Social Media</h2>
+                <p>Stay connected with our latest updates, Quran lessons, and educational content</p>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.youtube.com/@Mohamed-Haadii" class="social-icon youtube" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.instagram.com/mohamedhaadii114" class="social-icon instagram" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@mohamed.haadii" class="social-icon tiktok" target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any questions or to schedule a visit</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Hifz Program</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 7 Oak St, Unit A&B, Toronto, ON M9N 1R7</p>
+                        <p><i class="fas fa-phone"></i> (416) 555-1234</p>
+                        <p><i class="fas fa-envelope"></i> info@hifzprogram.com</p>
+                        <p><i class="fas fa-clock"></i> Office Hours: Mon-Thu 4pm-8pm, Sun 3pm-6pm</p>
+                    </div>
+                    <p>We welcome students from all backgrounds to join our Hifz program. Our experienced teachers
+                        provide personalized attention to help each student achieve their Quran memorization goals.</p>
+                </div>
+                <div class="map">
+                    <!-- Interactive Map with Google Maps Link -->
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Visit Our Location</h4>
+                        <p>PF59+43 Toronto, Ontario<br>7 Oak St, Unit A&B</p>
+                        <a href="https://maps.app.goo.gl/gH9mcKhihKghb6v66" class="map-btn" target="_blank">
+                            <i class="fas fa-directions"></i> Open in Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Hifz Program</h3>
+                    <p>Dedicated to helping students memorize the Holy Quran with proper Tajweed and understanding.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#social">Social Media</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#programs">Full Time Hifz</a></li>
+                        <li><a href="#programs">Part Time Hifz</a></li>
+                        <li><a href="#programs">Arabic Language</a></li>
+                        <li><a href="#programs">Quran Reading & Writing</a></li>
+                        <li><a href="#programs">Ijazah Program</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@Mohamed-Haadii" target="_blank"><i
+                                    class="fab fa-youtube"></i> YouTube</a></li>
+                        <li><a href="https://www.instagram.com/mohamedhaadii114" target="_blank"><i
+                                    class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@mohamed.haadii" target="_blank"><i
+                                    class="fab fa-tiktok"></i> TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Hifz Program. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
